@@ -30,7 +30,7 @@ Which is why I have started work on [laravel-nats] for Go. It currently supports
 
 To show it all in action.. I said "claude make a fun demo" and it said *let me cook*
 
-And now we have [JetStream Pizza][jp]
+And now we have [JetStream Pizza][jp]!
 
 [Laravel-go]: https://laravel.com/go
 [laravel-nats]: https://github.com/danielmichaels/laravel-nats
